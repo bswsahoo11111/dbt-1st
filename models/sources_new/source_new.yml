@@ -1,0 +1,8 @@
+sources:
+  - name: customer360
+    database: gdp_pii_preprod
+    schema: customer360
+    tables:
+      - name: credit_card_account_datamart
+      - name: table2
+      - name: table3

@@ -1,0 +1,5 @@
+{% test prev_year(model, column_name) %}
+    SELECT *
+    FROM {{ model }}
+    WHERE DATE({{ column_name }}) < '2022-01-01'
+{% endtest %}

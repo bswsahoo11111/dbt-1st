@@ -1,0 +1,32 @@
+version: 2
+models:
+  - name: bronze_sales
+    description: "Bronze layer table for sales data"
+    config:
+      materialized: view
+      schema: bronze2
+    columns:
+      - name: account_number
+        tests:
+          - not_null
+          - unique:
+               config:
+                 severity: warn
+
+      - name: update_time
+        tests:
+          - prev_year:
+              config:
+                severity: warn
+          
+
+  
+  - name: bronze_airports
+    description: "Bronze layer table for airports data"
+    config:
+      materialized: view
+      schema: bronze2
+    columns:
+      - name: account_number
+        tests:
+          - not_null

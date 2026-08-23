@@ -1,0 +1,1 @@
+select * from `gdp_pii_preprod`.`bronze2`.`bronze_sales` where date(update_time) < '2022-01-01'

@@ -1,0 +1,22 @@
+
+    
+    
+    
+    create or replace table `gdp_pii_preprod`.`sta`.`customers` (`Name` string ,`Abbreviation` string ,`Numeric` bigint ,`Numeric-2` bigint )
+    
+    using delta
+  
+    
+    
+    
+    
+    
+  ;
+    -- dbt seed --
+    
+          insert overwrite `gdp_pii_preprod`.`sta`.`customers` values
+          (%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s),(%s,%s,%s,%s)
+      
+
+;
+  
